@@ -1,0 +1,9 @@
+mydb:
+  host: localhost
+  user: myuser
+  password: mypassword
+myservice:
+  user: admin
+  password: secret
+  endpoint: https://localhost
+  topics: [service_topic1, service_topic2]
