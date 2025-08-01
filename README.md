@@ -1,4 +1,10 @@
+![PYTHON](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+
 ![CI](https://github.com/tomatoTurbo/pyEasyConfig/actions/workflows/python-ci.yml/badge.svg)
+![GitHub License](https://img.shields.io/github/license/tomatoTurbo/pyEasyConfig)
+![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/tomatoTurbo/pyEasyConfig/python-ci.yml)
+![GitHub Release](https://img.shields.io/github/v/release/tomatoTurbo/pyEasyConfig)
+
 
 # PyEasyConfig
 
